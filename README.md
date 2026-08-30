@@ -71,18 +71,6 @@ and providing interpretable insights for decision support.
 
 ---
 
-### 🧠 Brain Tumor Detection
-
-**YOLOv10 + Ultralytics + OpenCV**
-
-Deep learning-based computer vision project focused on identifying
-brain tumors from MRI images.
-
-**Focus**
-`Object Detection` `Medical Imaging` `Deep Learning` `OpenCV`
-
----
-
 ### 🎥 Suspicious Activity Detection
 
 **YOLO + CNN + Computer Vision**
