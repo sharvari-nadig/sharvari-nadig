@@ -142,20 +142,22 @@ A deep learning-based medical intelligence framework designed to identify multip
 
 ---
 
-### 4. Real-Time Suspicious Activity Detection
+### 4. Empowering Object Detection through Machine Learning for Detecting Suspicious Activity
 
-**Python · YOLO · CNN · OpenCV**
+**Python · YOLO · CNN · Computer Vision · Deep Learning**
 
-A computer vision-based video analysis system designed to identify suspicious activities through object detection and deep learning.
+A machine learning and computer vision-based project focused on object detection and suspicious activity analysis using video/image data. The project explores YOLO-based object detection and CNN-based approaches for identifying potentially suspicious activity.
 
 **Key Contributions**
 
-- Implemented YOLO and CNN-based object detection workflows.
-- Worked on video processing and frame-level analysis.
-- Implemented annotation, model training, validation, and testing workflows.
-- Explored model optimization for real-time detection.
+- Worked on YOLO-based object detection for identifying relevant objects in visual data.
+- Explored CNN-based approaches for suspicious activity analysis.
+- Worked with computer vision and deep learning techniques for activity monitoring.
+- Contributed to the development of the suspicious activity detection project as part of a collaborative project.
 
-**Technologies:** `Python` `YOLO` `CNN` `OpenCV` `Computer Vision`
+**Technologies:** `Python` `YOLO` `CNN` `Computer Vision` `Deep Learning`
+
+🔗 **[View Project on GitHub](PASTE_YOUR_EXACT_GITHUB_REPOSITORY_URL_HERE)**
 
 ---
 
